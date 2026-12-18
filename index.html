@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conor Banahan</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap">
+<style>
+/* layout: a dark banner holding the name in a box and a row of tabs; white page; biography on the left, photograph on the right */
+:root{--band:#16263f;--band2:#0f1b2e;--box:#1f3352;--tab:#e8c98a;--accent:#1f5fa8;--ink:#2b2f36;--mute:#6a707a;--page:#ffffff;--rule:#d7dbe2;--tint:#f4f6f9;
+--display:"Libre Baskerville",Georgia,"Times New Roman",serif;--body:Verdana,Geneva,Tahoma,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--band:#0f1b2e;--band2:#0a1321;--box:#182a45;--accent:#8ab6ea;--ink:#e3e6eb;--mute:#9aa1ad;--page:#14171c;--rule:#2c323c;--tint:#1a1f27;color-scheme:dark}}
+:root[data-theme="dark"]{--band:#0f1b2e;--band2:#0a1321;--box:#182a45;--accent:#8ab6ea;--ink:#e3e6eb;--mute:#9aa1ad;--page:#14171c;--rule:#2c323c;--tint:#1a1f27;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.75}
+a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.band{background:var(--band);border-top:30px solid var(--band2)}
+.band .in{max-width:1000px;margin:0 auto;padding:0 20px}
+.name{display:inline-block;font-family:var(--display);color:#fff;font-size:clamp(34px,6vw,50px);line-height:1.15;background:var(--box);border:1px solid #2c4568;padding:14px 20px;margin:0 0 30px}
+nav{display:flex;flex-wrap:wrap}
+nav a{font-family:var(--display);font-weight:700;font-size:15px;letter-spacing:.03em;text-transform:uppercase;color:#f3e6c9;padding:14px 24px;border:1px solid transparent;border-bottom:0}
+nav a:hover{text-decoration:none;color:#fff}
+nav a[aria-current="page"]{color:var(--tab);background:var(--box);border-color:#2c4568}
+</style>
+<header class="band"><div class="in">
+<p class="name">Conor Banahan</p>
+<nav aria-label="Sections"><a href="#home" data-v="home">Home</a><a href="#research" data-v="research">Research</a><a href="#data" data-v="data">Data</a></nav>
+</div></header>
+
+<style>
+main{max-width:1000px;margin:0 auto;padding:64px 20px 80px}
+section[hidden]{display:none}
+h1{font-family:var(--display);font-weight:400;font-size:30px;line-height:1.25;margin:0 0 40px;padding-bottom:18px;border-bottom:1px dashed var(--rule)}
+h2{font-family:var(--display);font-weight:400;font-size:20px;margin:40px 0 12px}
+p{max-width:74ch;margin:0 0 1.4em}
+.bio{display:grid;grid-template-columns:minmax(0,1fr) 262px;gap:90px;align-items:start}
+.photo{display:block;width:100%;height:auto}
+.todo{color:var(--mute);font-style:italic}
+@media (max-width:720px){.bio{grid-template-columns:1fr;gap:30px}.photo{max-width:200px}main{padding-top:36px}}
+</style>
+<main>
+<section id="v-home">
+<div class="bio">
+<div>
+<h1>Conor Banahan</h1>
+<p>I am a PhD student in economics at University College Dublin. My research interests lie in energy, environmental and financial economics, and in the economics of the thoroughbred industry. Before the PhD I was a research assistant at the Economic and Social Research Institute. I hold a BSc from Dublin City University and an MSc in Economics from Trinity College Dublin.</p>
+<p>I write <em>The Bloodstock Review</em>, a column of data-led articles on bloodstock sales, stallion fees and the racing industry.</p>
+<p><strong>Contact Address:</strong> School of Economics, University College Dublin, Belfield, Dublin 4, Ireland.</p>
+<p><strong>Email:</strong> <a href="mailto:cbanahan7@gmail.com">cbanahan7@gmail.com</a></p>
+</div>
+<img class="photo" src="photo.jpg" alt="Conor Banahan" width="350" height="338">
+</div>
+</section>
+
+<style>
+ol.pubs{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:16px}
+ol.pubs .t{display:block} ol.pubs span.t{color:var(--ink)}
+ol.pubs .m{display:block;color:var(--mute);font-size:14px}
+</style>
+<section id="v-research" hidden>
+<h1>Research</h1>
+<h2 style="margin-top:0">Journal articles</h2>
+<ol class="pubs">
+<li><a class="t" href="https://doi.org/10.1080/00036846.2026.2639659">Beyond the hammer: trainer value and market inefficiencies in the bloodstock industry</a><span class="m"><em>Applied Economics</em>, 2026.</span></li>
+<li><a class="t" href="https://doi.org/10.1080/13676261.2025.2555923">Regional youth employment: trends, drivers and the impact of the knowledge economy and decarbonisation</a><span class="m">With Adele Whelan and Elisa Staffa. <em>Journal of Youth Studies</em>, 2026.</span></li>
+<li><span class="t">Who is better off? Updated cross-border differences in living standards, opportunities and quality of life on the island of Ireland</span><span class="m">With Adele Bergin and Seamus McGuinness. <em>Irish Studies in International Affairs</em>, 2026.</span></li>
+</ol>
+
+<h2>Working papers</h2>
+<ol class="pubs">
+<li><a class="t" href="https://papers.ssrn.com/abstract=6596532">Avoiding the Crowd: Sequential Mispricing in the Thoroughbred Pinhooking Market</a><span class="m">SSRN working paper 6596532.</span></li>
+<li><a class="t" href="https://papers.ssrn.com/abstract=5240427">The Minimum Wage and Intra-Industry Wage Differentials</a><span class="m">SSRN working paper 5240427.</span></li>
+<li><a class="t" href="https://cowork4youth.org/wp-content/uploads/2024/04/%CE%9F10.-2020-1-0444_del2799-1.pdf">Regional Youth Employment: What are the recent trends and drivers?</a><span class="m">With Adele Whelan and Elisa Staffa. Cowork4YOUTH working paper.</span></li>
+</ol>
+
+<h2>Reports</h2>
+<ol class="pubs">
+<li><a class="t" href="https://www.esri.ie/publications/health-inequalities-on-the-island-of-ireland-area-level-deprivation-health-and">Health inequalities on the island of Ireland: Area-level deprivation, health and lifestyle factors in Northern Ireland and Ireland</a><span class="m">With Gretta Mohan. ESRI Research Series, 2026.</span></li>
+<li><a class="t" href="https://www.esri.ie/publications/economic-overview-of-ireland-and-northern-ireland">Economic Overview of Ireland and Northern Ireland</a><span class="m">With Adele Bergin and Seamus McGuinness. ESRI Research Series, 2025.</span></li>
+<li><a class="t" href="https://www.esri.ie/publications/understanding-trends-in-property-level-rental-inflation">Understanding trends in property-level rental inflation</a><span class="m">With Rachel Slaymaker and Janez Kren. ESRI Survey and Statistical Report Series, 2025.</span></li>
+<li><a class="t" href="https://www.cedefop.europa.eu/files/determinants_of_regional_youth_employment.pdf">Determinants of Regional Youth Employment in Greece, Ireland, Italy, and Spain</a><span class="m">With Adele Whelan and Elisa Staffa. Cowork4YOUTH, Output 7, 2023.</span></li>
+</ol>
+
+
+<h2>The Irish Field</h2>
+<ol class="pubs">
+<li><span class="t">Why it makes sense to send the best horses to the best trainers</span><span class="m"><em>The Irish Field</em>, September 2026.</span></li>
+</ol>
+</section>
+
+<style>
+.get{display:inline-block;background:var(--band);color:#fff;font-weight:bold;padding:11px 20px;margin:4px 0 2px;border-radius:3px}
+.get:hover{background:var(--box);text-decoration:none}
+.getnote{color:var(--mute);font-size:13.5px;margin:8px 0 0}
+dl.sheets{margin:0;max-width:60em;border-top:1px solid var(--rule)}
+dl.sheets div{display:grid;grid-template-columns:170px 1fr;gap:18px;padding:9px 0;border-bottom:1px solid var(--rule)}
+dl.sheets dt{font-weight:bold} dl.sheets dd{margin:0}
+@media (max-width:560px){dl.sheets div{grid-template-columns:1fr;gap:0}}
+.src{font-size:13.5px;color:var(--mute);margin-top:28px}
+</style>
+<section id="v-data" hidden>
+<h1>Data</h1>
+<p>The data below is from thirteen yearling sales from 2015 to 2026.</p>
+<a class="get" id="dl" href="yearling-sales-data.xlsx" download="Yearling sales data.xlsx">Download the workbook (.xlsx)</a>
+<p class="getnote" id="dlmsg"></p>
+</section>
+</main>
+<script>
+const views=['home','research','data'];
+function show(){
+  let h=location.hash.slice(1); if(!views.includes(h))h='home';
+  for(const v of views){document.getElementById('v-'+v).hidden=(v!==h);}
+  document.querySelectorAll('nav a').forEach(a=>{if(a.dataset.v===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+  window.scrollTo(0,0);
+}
+addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>
